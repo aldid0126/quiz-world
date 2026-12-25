@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src https://ionbqorvntqnduhqsxka.supabase.co; base-uri 'none'; form-action 'none'">
+<title>퀴즈 관리</title>
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../jua.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header><h1>퀴즈 관리</h1><button id="out" class="quiet" hidden>로그아웃</button></header>
+<main id="app"><p class="empty">불러오는 중이에요.</p></main>
+<dialog id="dlg"></dialog>
+<p id="toast" role="status" aria-live="polite"></p>
+<script src="supabase.js"></script>
+<script src="data.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
